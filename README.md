@@ -1,6 +1,6 @@
 # sanity-plugin-recurring-dates
 
-> This is plugin supports **Sanity Studio v5 / v6**.
+> This is plugin supports **Sanity Studio v6 (6.27 or later) / v7**.
 
 This is a plugin to add a custom input component to your Sanity Studio which allows you to specify recurring dates.
 

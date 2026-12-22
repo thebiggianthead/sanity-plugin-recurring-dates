@@ -1,7 +1,7 @@
 import {TrashIcon} from '@sanity/icons/Trash'
 import {WarningOutlineIcon} from '@sanity/icons/WarningOutline'
 import {Box, Button, Card, Flex, Stack, Text} from '@sanity/ui'
-import {upperFirst} from 'lodash'
+import upperFirst from 'lodash/upperFirst.js'
 import {useCallback} from 'react'
 import React from 'react'
 import {type ObjectInputProps, unset} from 'sanity'

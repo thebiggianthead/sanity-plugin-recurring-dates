@@ -1,14 +1,9 @@
 import {Box, Flex, Grid, Select, Stack, Text} from '@sanity/ui'
-import {upperFirst} from 'lodash'
+import upperFirst from 'lodash/upperFirst.js'
 import React, {useCallback, useState} from 'react'
 import {datetime, rrulestr} from 'rrule'
-import {
-  ObjectInputMember,
-  type ObjectInputProps,
-  type ObjectSchemaType,
-  type Rule,
-  set,
-} from 'sanity'
+import {type ObjectInputProps, type ObjectSchemaType, type Rule, set} from 'sanity'
+import {ObjectInputMember} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 import {Feedback} from 'sanity-plugin-utils'
 
 import type {PluginConfig, WithRequiredProperty} from '../types'
