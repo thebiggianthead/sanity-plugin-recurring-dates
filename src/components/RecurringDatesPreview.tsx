@@ -1,5 +1,5 @@
 import {DEFAULT_DATE_FORMAT, DEFAULT_TIME_FORMAT, format} from '@sanity/util/legacyDateFormat'
-import {upperFirst} from 'lodash'
+import upperFirst from 'lodash/upperFirst.js'
 import React from 'react'
 import {datetime, rrulestr} from 'rrule'
 import type {ObjectSchemaType, PreviewProps} from 'sanity'

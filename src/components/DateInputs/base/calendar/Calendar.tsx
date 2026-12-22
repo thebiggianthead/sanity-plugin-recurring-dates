@@ -2,7 +2,7 @@ import {ChevronLeftIcon} from '@sanity/icons/ChevronLeft'
 import {ChevronRightIcon} from '@sanity/icons/ChevronRight'
 import {Box, Button, Flex, Grid, Select, Text} from '@sanity/ui'
 import {addDays, addMonths, setDate, setHours, setMinutes, setMonth, setYear} from 'date-fns'
-import {range} from 'lodash'
+import range from 'lodash/range.js'
 import React, {forwardRef, useCallback, useEffect, useImperativeHandle, useRef} from 'react'
 
 import {CalendarMonth} from './CalendarMonth'
